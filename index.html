@@ -289,8 +289,25 @@
         overflow-y: auto;
       }
 
+      html {
+        background: #000;
+      }
+
       body {
         padding: 28px 20px 78px;
+        background: transparent;
+      }
+
+      /* Mobilde arka planı ekrana sabitle ve karakteri ortalayarak orantılı ölçekle */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+          url("bg.jpg") 32% top / cover no-repeat;
+        pointer-events: none;
       }
 
       .layout {
@@ -403,7 +420,7 @@
       <p class="name">ciklat</p>
 
       <p class="label">A little about me</p>
-      <p class="role">javascript dev</p>
+      <p class="role">Javascript Developer</p>
       <h1>Life is weird so are my works</h1>
       <p class="bio">
         <span>Hello! I do stuff that matters.</span>
