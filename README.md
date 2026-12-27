@@ -1,2 +1,3 @@
 A simple portfolio website made with HTML :D
-<img width="1920" height="1190" alt="wp1860723-rezero-wallpapers" src="https://github.com/user-attachments/assets/5db13d7d-8964-487d-a82f-2cb1e11911f0" /> 
+If you want to create one like this too contact: 
+<img width="1398" height="2048" alt="HZaAMHKaUAABVCZ" src="https://github.com/user-attachments/assets/6fcca170-a284-4833-965b-a95a3b3dc999" />
